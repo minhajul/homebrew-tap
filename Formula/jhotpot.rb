@@ -2,8 +2,8 @@
 class Jhotpot < Formula
   desc "Menu bar app for screenshots, including entire scrolling pages"
   homepage "https://jhotpot-app.vercel.app"
-  url "https://github.com/minhajul/jhotpot/releases/download/v0.1.1/Jhotpot.tar.gz"
-  sha256 "368e4788f6c281cfd8d527a1eab90bc5b1947a8943e34b6519863e72aa5fd113"
+  url "https://github.com/minhajul/jhotpot/releases/download/v0.1.2/Jhotpot.tar.gz"
+  sha256 "90ae8de8fdf03604c73aa4b0e949201f6ccc167ce2321df886576e4b5e19ff37"
   license "MIT"
 
   depends_on arch: :arm64
